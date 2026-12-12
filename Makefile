@@ -153,8 +153,6 @@ UPROGS=\
 	$U/_forphan\
 	$U/_dorphan\
 	$U/_sync\
-	$U/_rtctest\
-	$U/_drivertest\
 	$U/_hexdump\
 	$U/_date
 
