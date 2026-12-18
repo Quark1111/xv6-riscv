@@ -15,7 +15,6 @@ rtctime(void)
 {
     acquire(&rtc_lock);
     uint32 low = *(volatile uint32 *)RTC_TIME_LOW;
-    __sync_synchronize();
     uint32 high = *(volatile uint32 *)RTC_TIME_HIGH;
     release(&rtc_lock);
     return ((uint64)high << 32) | low;
